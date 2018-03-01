@@ -1,6 +1,7 @@
 # 인터넷응용및 실습 과목 홈페이지
 
-TODO
+교수: 안기영
+조교: 이윤선
 
 ## 교과목 소개
 이 과목은 웹프로그래밍 과목의 선수과목으로 웹페이지 작성 등 웹 기반 기술의 기초가 되는 [HTML](https://www.w3.org/TR/html/)과 [CSS](https://www.w3.org/TR/CSS/)를 익히는 것을 목적으로 하며 웹프로그래밍에 가장 많이 활용되는 [JavaScript](https://www.javascript.com/)도 함께 다룬다.
