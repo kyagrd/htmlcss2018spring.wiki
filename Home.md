@@ -1,9 +1,9 @@
 # 한남대학교 인터넷응용및실습 과목 홈페이지
 
- * 교수: [안기영](http://kyagrd.github.io/) (컴퓨터공학과 조교수)
+ * [안기영](http://kyagrd.github.io/) (컴퓨터공학과 조교수)
      * 이메일: kyagrd@gmail.com
-     * 연구실: 09-07-03
- * 조교: 이윤선 (컴퓨터공학과 석사과정 장학조교)
+     * 연구실: 09-07-03 (아직 office hour는 미정)
+ * 이윤선 (컴퓨터공학과 석사과정 장학조교)
 
 TODO office hour TODO
 
