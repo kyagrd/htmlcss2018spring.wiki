@@ -4,7 +4,7 @@
      * 이메일: kyagrd@gmail.com
      * 연구실: 09-07-03 (아직 office hour는 미정)
  * 이윤선 (컴퓨터공학과 석사과정 장학조교)
-     * 이메일: 이메일: yoon7829@gmail.com
+     * 이메일: yoon7829@gmail.com
 ## 교과목 소개
 이 과목은 웹프로그래밍 과목의 선수과목으로 웹페이지 작성 등 웹 기반 기술의 기초가 되는 [HTML](https://www.w3.org/TR/html/)과 [CSS](https://www.w3.org/TR/CSS/)를 익히는 것을 목적으로 하며 웹프로그래밍에 가장 많이 활용되는 [JavaScript](https://www.javascript.com/)도 함께 다룬다.
 
